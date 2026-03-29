@@ -1,0 +1,73 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+
+    /* Coffee shop palette — OKLCH */
+    /* #F3EEE4 cream */
+    --background: 0.955 0.014 80;
+    /* #2B1A12 espresso */
+    --foreground: 0.23 0.045 40;
+    /* card = cream */
+    --card: 0.955 0.014 80;
+    --card-foreground: 0.23 0.045 40;
+    --popover: 0.955 0.014 80;
+    --popover-foreground: 0.23 0.045 40;
+    /* primary = caramel #A66A3A */
+    --primary: 0.565 0.105 50;
+    --primary-foreground: 0.97 0.008 80;
+    /* secondary = pale beige #EFE1C7 */
+    --secondary: 0.918 0.028 80;
+    --secondary-foreground: 0.23 0.045 40;
+    --muted: 0.918 0.028 80;
+    --muted-foreground: 0.48 0.04 45;
+    --accent: 0.565 0.105 50;
+    --accent-foreground: 0.97 0.008 80;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    /* border muted tan #D8C7AE */
+    --border: 0.843 0.035 75;
+    --input: 0.843 0.035 75;
+    --ring: 0.565 0.105 50;
+    --chart-1: 0.646 0.222 41.116;
+    --chart-2: 0.6 0.118 184.704;
+    --chart-3: 0.398 0.07 227.392;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+    --sidebar: 0.955 0.014 80;
+    --sidebar-foreground: 0.23 0.045 40;
+    --sidebar-primary: 0.565 0.105 50;
+    --sidebar-primary-foreground: 0.97 0.008 80;
+    --sidebar-accent: 0.918 0.028 80;
+    --sidebar-accent-foreground: 0.23 0.045 40;
+    --sidebar-border: 0.843 0.035 75;
+    --sidebar-ring: 0.565 0.105 50;
+
+    /* Coffee-specific custom tokens */
+    --coffee-espresso: oklch(0.23 0.045 40);
+    --coffee-caramel: oklch(0.565 0.105 50);
+    --coffee-cream: oklch(0.955 0.014 80);
+    --coffee-beige: oklch(0.918 0.028 80);
+    --coffee-dark: oklch(0.18 0.04 38);
+    --coffee-footer-text: oklch(0.935 0.018 78);
+    --coffee-tan: oklch(0.843 0.035 75);
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  }
+}
